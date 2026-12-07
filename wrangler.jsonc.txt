@@ -1,0 +1,7 @@
+{
+  "name": "signalx-bot",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "kv_namespaces": [{ "binding": "KV" }],
+  "triggers": { "crons": ["0 * * * *"] }
+}
